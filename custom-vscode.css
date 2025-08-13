@@ -1,0 +1,64 @@
+/* Catppuccin Mocha Variables */
+:root {
+  --ctp-base: #1e1e2e;
+  --ctp-mantle: #181825;
+  --ctp-crust: #11111b;
+  --ctp-mauve: #cba6f7;
+  --ctp-text: #cdd6f4;
+  --ctp-surface0: #313244;
+}
+
+/* Base */
+.monaco-workbench {
+  background: rgba(var(--ctp-base), 0.92) !important;
+  backdrop-filter: blur(10px) !important;
+  box-shadow: inset 0 0 50px rgba(53, 39, 83, 0.575) !important;
+}
+
+.quick-input-list .monaco-list-row {
+  color: var(--ctp-mauve) !important;
+}
+
+.quick-input-list .monaco-highlighted-label {
+  color: var(--ctp-mauve) !important;
+}
+
+.quick-input-widget .quick-input-list {
+  background-color: transparent !important;
+}
+
+/* Command Palette */
+.quick-input-widget {
+  backdrop-filter: blur(20px) !important;
+  top: 30% !important;
+  background: rgba(var(--ctp-mantle), 0.98) !important;
+  border: 1px solid var(--ctp-mauve) !important;
+  box-shadow:
+    0 12px 40px rgba(53, 39, 83, 0.575),
+    0 0 0 1px rgba(203, 166, 247, 0.15) !important;
+  border-radius: 16px !important;
+  padding: 18px !important;
+
+}
+
+/* Barra lateral */
+.part.sidebar {
+  background: rgba(var(--ctp-mantle), 0.85) !important;
+  backdrop-filter: blur(8px) !important;
+  box-shadow:
+    8px 0 20px rgba(53, 39, 83, 0.575),
+    inset -1px 0 0 rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Pestañas */
+.tab.active {
+  box-shadow:
+    0 0 15px rgba(203, 166, 247, 0.2),
+    inset 0 -2px 0 var(--ctp-mauve) !important;
+}
+
+/* Scrollbar */
+.monaco-scrollable-element > .scrollbar > .slider {
+  background: var(--ctp-mauve) !important;
+  box-shadow: 0 0 10px rgba(203, 166, 247, 0.4) !important;
+}
