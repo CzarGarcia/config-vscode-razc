@@ -1,0 +1,71 @@
+{
+  // ===== Core =====
+  "window.titleBarStyle": "custom",
+  "workbench.colorTheme": "Catppuccin Mocha",
+  "workbench.sideBar.location": "right",
+  "workbench.activityBar.location": "hidden",
+  "workbench.statusBar.visible": false,
+  "workbench.startupEditor": "none",
+  "workbench.editor.empty.hint": "hidden",
+  "workbench.tree.indent": 16,
+  "workbench.tree.enableStickyScroll": false,
+
+  // ===== Editor =====
+  "editor.fontFamily": "'Fira Code', 'Monaspace Argon', monospace",
+  "editor.fontSize": 15,
+  "editor.lineHeight": 26,
+  "editor.fontWeight": "400",
+  "editor.fontLigatures": true,
+  "editor.minimap.enabled": false,
+  "editor.lineNumbers": "on",
+  "editor.renderWhitespace": "none",
+  "editor.padding.top": 16,
+  "editor.cursorBlinking": "phase",
+  "editor.stickyScroll.enabled": false,
+  "editor.guides.bracketPairs": "active",
+  "editor.guides.indentation": true,
+  "editor.guides.highlightActiveIndentation": true,
+  "editor.tokenColorCustomizations": {
+    "[Catppuccin Mocha]": {
+      "textMateRules": [
+        {
+          "scope": ["comment", "punctuation.definition.comment"],
+          "settings": { "fontStyle": "italic", "foreground": "#6c7086" }
+        }
+      ]
+    }
+  },
+
+  // ===== Files =====
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": false,
+  "files.trimFinalNewlines": true,
+  "explorer.confirmDelete": false,
+  "explorer.compactFolders": false,
+  "explorer.sortOrder": "type",
+
+  // ===== Formatting =====
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.requireConfig": true,
+  "prettier.tabWidth": 4,
+  "[javascript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[typescriptreact]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[css]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[html]": { "editor.defaultFormatter": "apility.beautify-blade" },
+  "[php]": { "editor.defaultFormatter": "bmewburn.vscode-intelephense-client" },
+
+  // ===== Extensions =====
+  "material-icon-theme.saturation": 0.6,
+  "material-icon-theme.files.color": "#89b4fa", // Azul Catppuccin
+  "tailwindCSS.includeLanguages": { "plaintext": "html" },
+
+  // ===== Experimental =====
+  "enable-experimental-web-platform-features": true,
+
+  // ===== Custom CSS/JS =====
+  "vscode_custom_css.imports": [
+    "file:///home/cesar/Documents/custom-vscode.css",
+    "file:///home/cesar/Documents/custom-vscode-script.js"
+  ]
+}
